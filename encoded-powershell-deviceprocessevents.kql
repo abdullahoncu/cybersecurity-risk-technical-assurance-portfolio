@@ -1,0 +1,11 @@
+// DET-01: Suspicious PowerShell command-line indicators
+// Prerequisite: Microsoft Defender XDR DeviceProcessEvents table.
+// Validate field availability, retention and normal administrative baselines before production use.
+DeviceProcessEvents
+| where Timestamp > ago(1d)
+| where FileName in~ ("powershell.exe", "pwsh.exe")
+| extend Cmd = tolower(ProcessCommandLine)
+| where Cmd has_any ("-enc", "-encodedcommand", "frombase64string", "-windowstyle hidden", " -w hidden")
+| project Timestamp, DeviceName, AccountName, FileName, ProcessCommandLine,
+          InitiatingProcessFileName, InitiatingProcessCommandLine, SHA256
+| order by Timestamp desc

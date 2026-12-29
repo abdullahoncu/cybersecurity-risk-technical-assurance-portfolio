@@ -1,0 +1,21 @@
+# Control test record
+
+- Control ID / objective:
+- Risk(s) addressed:
+- System / process scope:
+- Control owner role:
+- Design description:
+- Population and period:
+- Sample selection method:
+- Evidence references:
+- Test steps:
+- Expected outcome:
+- Actual outcome:
+- Exceptions:
+- Design effectiveness: Effective / Partial / Ineffective / Not Tested
+- Implementation: Implemented / Partial / Not Implemented / Not Tested
+- Operating effectiveness: Effective / Partial / Ineffective / Not Tested
+- Overall conclusion and rationale:
+- Management response:
+- Remediation reference:
+- Retest date and result:

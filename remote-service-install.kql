@@ -1,0 +1,10 @@
+// DET-04: New Windows service installation
+// Prerequisite: Windows System event collection into Event table.
+Event
+| where TimeGenerated > ago(1d)
+| where EventLog == "System" and EventID == 7045
+| extend ServiceName=tostring(EventData.ServiceName),
+         ImagePath=tostring(EventData.ImagePath),
+         Account=tostring(EventData.AccountName)
+| project TimeGenerated, Computer, ServiceName, ImagePath, Account
+| order by TimeGenerated desc

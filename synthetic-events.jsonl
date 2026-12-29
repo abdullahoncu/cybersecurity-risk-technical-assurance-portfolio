@@ -1,0 +1,6 @@
+{"timestamp":"2026-12-01T09:10:00Z","event_type":"process_create","host":"LAB-WIN-01","user":"analyst.test","image":"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe","command_line":"powershell.exe -NoProfile -EncodedCommand VwByAGkAdABlAC0ATwB1AHQAcAB1AHQAIAAnAEwAQQBCACcA","parent_image":"winword.exe","sha256":"SYNTHETIC_HASH_001","note":"Synthetic test event; not executable evidence."}
+{"timestamp":"2026-12-01T09:12:00Z","event_type":"auth_failure","host":"IDP-LAB","user":"user01@example.test","source_ip":"198.51.100.25","result":"failure"}
+{"timestamp":"2026-12-01T09:12:15Z","event_type":"auth_failure","host":"IDP-LAB","user":"user02@example.test","source_ip":"198.51.100.25","result":"failure"}
+{"timestamp":"2026-12-01T09:13:00Z","event_type":"auth_failure","host":"IDP-LAB","user":"user03@example.test","source_ip":"198.51.100.25","result":"failure"}
+{"timestamp":"2026-12-01T09:14:00Z","event_type":"privileged_group_change","host":"LAB-DC-01","actor":"svc-deploy","target":"temp.admin","group":"Domain Admins","event_id":4728,"change_ticket":null}
+{"timestamp":"2026-12-01T09:16:00Z","event_type":"service_install","host":"LAB-SRV-02","service":"UpdaterSvc","image_path":"C:\\ProgramData\\Updater\\update.exe","event_id":7045,"change_ticket":null}
